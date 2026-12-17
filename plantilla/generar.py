@@ -381,7 +381,8 @@ def steps_sec(c):
 
 def faq_sec(c):
     hrs = "; ".join(f"{a}: {b}" for a, b in c["hours_rows"])
-    fq = [("¿Qué días atienden?", hrs + "."), ("¿Dónde están?", c["address"] + ". También puede ver el mapa más abajo."),
+    fin = lambda t: t if t.endswith(".") else t + "."
+    fq = [("¿Qué días atienden?", fin(hrs)), ("¿Dónde están?", fin(c["address"]) + " También puede ver el mapa más abajo."),
           ("¿Cómo agendo una cita?", "Por WhatsApp: toque cualquier botón verde de esta página y escríbanos el día que prefiere.")]
     fq += [tuple(x) for x in c.get("faq", [])]
     det = "".join(f'<details class="faq__item"><summary>{E(q)}{icon("chevron-down","ic ic--sm faq__chev")}</summary><p>{E(a)}</p></details>' for q, a in fq)
