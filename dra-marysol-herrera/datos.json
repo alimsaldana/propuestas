@@ -1,0 +1,102 @@
+{
+  "name": "Dra. Marysol Herrera Salinas",
+  "short": "Dra. Marysol Herrera",
+  "tagline": "Odontopediatría e integral",
+  "districts": "Surco",
+  "rating": "5.0",
+  "reviews": 28,
+  "phone": "51976359102",
+  "address": "Juan Parra del Riego 129, Los Precursores, Santiago de Surco",
+  "h1": "Odontopediatra en Surco, con paciencia y cariño.",
+  "lead": "Citas puntuales y controles cada seis meses para niños y adultos en Los Precursores.",
+  "alt": "La Dra. Marysol Herrera en su consultorio infantil",
+  "photos": [
+    "img/marysol-1.jpg"
+  ],
+  "hours_rows": [
+    [
+      "Lunes a viernes",
+      "9 a. m. a 7 p. m."
+    ],
+    [
+      "Sábado",
+      "9 a. m. a 1 p. m."
+    ],
+    [
+      "Domingo",
+      "Cerrado"
+    ]
+  ],
+  "services_detail": [
+    [
+      "Primera consulta",
+      "Una visita tranquila para conocerse."
+    ],
+    [
+      "Limpieza y flúor",
+      "Dientes fuertes desde pequeños."
+    ],
+    [
+      "Controles semestrales",
+      "Prevención cada seis meses."
+    ],
+    [
+      "Curaciones",
+      "Con calma y explicando cada paso."
+    ],
+    [
+      "Sellantes",
+      "Protección para las muelas nuevas."
+    ],
+    [
+      "Odontología integral",
+      "También atiende a los papás."
+    ]
+  ],
+  "services_line": "Para niños y para toda la familia.",
+  "why": [
+    [
+      "Paciencia y cariño",
+      "Cada niño a su ritmo, sin apuros."
+    ],
+    [
+      "Citas puntuales",
+      "Te atiende a la hora acordada."
+    ],
+    [
+      "Todo explicado",
+      "Diagnósticos y tratamientos claros para los papás."
+    ]
+  ],
+  "close_line": "Lunes a viernes de 9 a. m. a 7 p. m., sábados hasta la 1 p. m.",
+  "float": [
+    "Sábados",
+    "9 a. m. a 1 p. m.",
+    "Controles para niños"
+  ],
+  "doctor": {
+    "name": "Dra. Marysol Herrera Salinas",
+    "short": "la Dra. Marysol",
+    "role": "Odontopediatría y odontología integral en Surco",
+    "label": "Su doctora",
+    "text": "Atiende a niños y también a sus papás en Los Precursores, con controles cada seis meses.",
+    "photo": true
+  },
+  "faq": [
+    [
+      "¿Atienden también a adultos?",
+      "Sí, la doctora también atiende a los papás con odontología integral."
+    ]
+  ],
+  "design": {
+    "hero": "brand-split",
+    "palette": "plaster-rose",
+    "type": "hanken",
+    "buttons": "solid",
+    "nav": "nav nav--split",
+    "mark": "stack",
+    "services": "numbered",
+    "rhythm": "dark-band"
+  },
+  "reviews_list": []
+}

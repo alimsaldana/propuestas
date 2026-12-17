@@ -1,0 +1,51 @@
+{
+  "_ayuda": "Cambia cada texto por los datos reales de la ficha de Google. Copia las reseñas tal cual, sin inventar. Borra doctor y faq si no aplican. Deja design en {} para que el generador elija un diseño nuevo.",
+  "name": "Nombre completo de la clínica",
+  "short": "Nombre corto",
+  "tagline": "Consultorio odontológico",
+  "districts": "Distrito",
+  "rating": "5.0",
+  "reviews": 25,
+  "phone": "51900000000",
+  "address": "Dirección exacta, Distrito",
+  "h1": "Frase principal corta, con el distrito.",
+  "lead": "Una o dos líneas con lo que ofrecen y dónde.",
+  "alt": "Describe la foto principal",
+  "photos": ["img/foto-1.jpg"],
+  "hours_rows": [
+    ["Lunes a viernes", "9 a. m. a 7 p. m."],
+    ["Sábado", "9 a. m. a 1 p. m."],
+    ["Domingo", "Cerrado"]
+  ],
+  "services_detail": [
+    ["Limpieza dental", "Una línea sobre el servicio."],
+    ["Blanqueamiento", "Una línea sobre el servicio."],
+    ["Curaciones", "Una línea sobre el servicio."],
+    ["Ortodoncia", "Una línea sobre el servicio."],
+    ["Implantes", "Una línea sobre el servicio."],
+    ["Urgencias", "Una línea sobre el servicio."]
+  ],
+  "services_line": "Una frase que resuma los servicios.",
+  "why": [
+    ["Razón 1", "Explicación corta, sacada de su ficha o sus reseñas."],
+    ["Razón 2", "Explicación corta."],
+    ["Razón 3", "Explicación corta."]
+  ],
+  "close_line": "Horario resumido en una frase.",
+  "float": ["Lunes a viernes", "9 a. m. a 7 p. m.", "Una nota breve"],
+  "doctor": {
+    "name": "Dra. Nombre Apellido",
+    "short": "la Dra. Nombre",
+    "role": "Especialidad y distrito",
+    "label": "Su doctora",
+    "text": "Dos líneas sobre la doctora, solo con datos de su ficha.",
+    "photo": false
+  },
+  "faq": [
+    ["¿Pregunta frecuente?", "Respuesta corta."]
+  ],
+  "reviews_list": [
+    ["Texto exacto de una reseña de Google.", "Nombre de quien la escribió"]
+  ],
+  "design": {}
+}

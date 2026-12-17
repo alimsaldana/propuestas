@@ -1,0 +1,89 @@
+{
+  "name": "Consultorio Odontológico del Pacífico",
+  "short": "Odontológico del Pacífico",
+  "tagline": "Odontología general y rehabilitación",
+  "districts": "San Borja",
+  "rating": "5.0",
+  "reviews": 14,
+  "phone": "51989000121",
+  "address": "Av. San Luis 2069, San Borja",
+  "h1": "Odontología familiar en San Borja.",
+  "lead": "Rehabilitación oral, endodoncia y segundas opiniones en Av. San Luis, San Borja.",
+  "alt": "Consultorio con sillón dental turquesa y ventana amplia",
+  "photos": [
+    "img/del-pacifico-1.jpg"
+  ],
+  "hours_rows": [
+    [
+      "Lunes a viernes",
+      "9 a. m. a 8 p. m."
+    ],
+    [
+      "Sábado",
+      "Hasta las 5 p. m."
+    ],
+    [
+      "Domingo",
+      "Cerrado"
+    ]
+  ],
+  "services_detail": [
+    [
+      "Odontología general",
+      "Evaluación, diagnóstico y plan claro."
+    ],
+    [
+      "Rehabilitación oral",
+      "Recupera piezas perdidas o dañadas."
+    ],
+    [
+      "Coronas y puentes",
+      "Restauraciones fijas y naturales."
+    ],
+    [
+      "Endodoncia",
+      "Tratamiento de conducto sin apuro."
+    ],
+    [
+      "Limpieza y profilaxis",
+      "Prevención cada seis meses."
+    ],
+    [
+      "Segundas opiniones",
+      "Revisamos tratamientos de otras clínicas."
+    ]
+  ],
+  "services_line": "Odontología general y rehabilitación para toda la familia.",
+  "why": [
+    [
+      "Pacientes de toda la vida",
+      "Familias que se atienden con nosotros hace años."
+    ],
+    [
+      "Segunda opinión honesta",
+      "Si otro tratamiento no salió bien, lo revisamos contigo."
+    ],
+    [
+      "Higiene impecable",
+      "Protocolos estrictos en cada atención."
+    ]
+  ],
+  "close_line": "Lunes a viernes de 9 a. m. a 8 p. m., sábados hasta las 5 p. m.",
+  "faq": [
+    [
+      "¿Dan segundas opiniones?",
+      "Sí, revisamos tratamientos hechos en otras clínicas y le explicamos qué opciones tiene."
+    ]
+  ],
+  "design": {
+    "hero": "photo-right",
+    "palette": "white-navy-tab",
+    "type": "newsreader",
+    "buttons": "pill",
+    "nav": "nav",
+    "mark": "stack",
+    "services": "numbered",
+    "rhythm": "dark-band"
+  },
+  "reviews_list": []
+}

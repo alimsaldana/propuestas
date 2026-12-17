@@ -1,0 +1,86 @@
+{
+  "name": "DS Clínica Dental",
+  "tagline": "Odontología familiar",
+  "districts": "Surquillo",
+  "rating": "5.0",
+  "reviews": 24,
+  "phone": "51992206316",
+  "address": "Av. Andrés Aramburú 808, piso 7, Surquillo",
+  "h1": "Odontología para toda la familia en Surquillo.",
+  "lead": "Atención a niños y adultos en Av. Aramburú, de lunes a sábado.",
+  "alt": "DS Clínica Dental",
+  "photos": [],
+  "hours_rows": [
+    [
+      "Lunes a viernes",
+      "9 a. m. a 8 p. m."
+    ],
+    [
+      "Sábado",
+      "9 a. m. a 5 p. m."
+    ],
+    [
+      "Domingo",
+      "Cerrado"
+    ]
+  ],
+  "services_detail": [
+    [
+      "Limpieza dental",
+      "Profunda y cuidadosa."
+    ],
+    [
+      "Curaciones",
+      "Resinas del color de tu diente."
+    ],
+    [
+      "Atención a niños",
+      "Visitas tranquilas desde pequeños."
+    ],
+    [
+      "Endodoncia",
+      "Tratamiento de conducto sin apuro."
+    ],
+    [
+      "Blanqueamiento",
+      "Una sonrisa más clara."
+    ],
+    [
+      "Evaluación completa",
+      "Diagnóstico y plan claro."
+    ]
+  ],
+  "services_line": "Para niños y adultos.",
+  "why": [
+    [
+      "Paciencia con los nerviosos",
+      "Ideal si te da miedo el dentista."
+    ],
+    [
+      "Para toda la familia",
+      "Niños y adultos en el mismo consultorio."
+    ],
+    [
+      "Precios accesibles",
+      "Varias formas de pago."
+    ]
+  ],
+  "close_line": "Lunes a viernes de 9 a. m. a 8 p. m., sábados hasta las 5 p. m.",
+  "faq": [
+    [
+      "¿Atienden a niños?",
+      "Sí, niños y adultos en el mismo consultorio."
+    ]
+  ],
+  "design": {
+    "hero": "brand-statement",
+    "palette": "cool-white-slate",
+    "type": "fraunces",
+    "buttons": "pill",
+    "nav": "nav",
+    "mark": "dots",
+    "services": "rows",
+    "rhythm": "dark-band"
+  },
+  "reviews_list": []
+}

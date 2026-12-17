@@ -1,0 +1,93 @@
+{
+  "name": "Complete Dent",
+  "tagline": "Odontología integral",
+  "districts": "Pueblo Libre",
+  "rating": "5.0",
+  "reviews": 141,
+  "phone": "51944264402",
+  "address": "Av. Simón Bolívar 524, Pueblo Libre",
+  "h1": "Tu dentista de confianza en Pueblo Libre.",
+  "lead": "Ortodoncia, endodoncia y extracciones, con citas hasta las 11 de la noche.",
+  "alt": "Recepción de Complete Dent con mostrador blanco y logo del diente",
+  "photos": [
+    "img/complete-dent-1.jpg"
+  ],
+  "hours_rows": [
+    [
+      "Lunes a viernes",
+      "10 a. m. a 11 p. m."
+    ],
+    [
+      "Sábado",
+      "10 a. m. a 9 p. m."
+    ],
+    [
+      "Domingo",
+      "Cerrado"
+    ]
+  ],
+  "services_detail": [
+    [
+      "Evaluación y limpieza",
+      "Un diagnóstico claro desde la primera cita."
+    ],
+    [
+      "Ortodoncia",
+      "Brackets con controles puntuales."
+    ],
+    [
+      "Muelas del juicio",
+      "Extracción con anestesia bien aplicada."
+    ],
+    [
+      "Curaciones",
+      "Resinas del color de tu diente."
+    ],
+    [
+      "Endodoncia",
+      "Tratamiento de conducto explicado paso a paso."
+    ],
+    [
+      "Prótesis dentales",
+      "Fijas y removibles, a tu medida."
+    ]
+  ],
+  "services_line": "Odontología integral en Av. Simón Bolívar.",
+  "why": [
+    [
+      "Horario extendido",
+      "Lunes a viernes hasta las 11 p. m. y sábados hasta las 9 p. m."
+    ],
+    [
+      "Explicamos cada paso",
+      "Sabrás qué se hace y por qué en cada cita."
+    ],
+    [
+      "Trato cercano",
+      "Pacientes que llegan con miedo y salen tranquilos."
+    ]
+  ],
+  "close_line": "Lunes a viernes hasta las 11 p. m., sábados hasta las 9 p. m.",
+  "float": [
+    "Lunes a viernes",
+    "Hasta 11 p. m.",
+    "Citas después del trabajo"
+  ],
+  "faq": [
+    [
+      "¿Atienden de noche?",
+      "Sí, de lunes a viernes hasta las 11 p. m. y los sábados hasta las 9 p. m."
+    ]
+  ],
+  "design": {
+    "hero": "split-mirror",
+    "palette": "teal-on-paper",
+    "type": "schibsted",
+    "buttons": "block",
+    "nav": "nav nav--centre",
+    "mark": "ring",
+    "services": "cards",
+    "rhythm": "dark-band"
+  },
+  "reviews_list": []
+}

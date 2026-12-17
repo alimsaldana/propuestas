@@ -1,0 +1,93 @@
+{
+  "name": "Dental Smile Miraflores",
+  "tagline": "Odontología general",
+  "districts": "Miraflores",
+  "rating": "5.0",
+  "reviews": 20,
+  "phone": "51995737077",
+  "address": "Jorge Chávez 115, oficina 202, Miraflores",
+  "h1": "Odontología general en Miraflores.",
+  "lead": "Urgencias atendidas el mismo día, de lunes a sábado en Jorge Chávez.",
+  "alt": "Recepción de Dental Smile con pared celeste",
+  "photos": [
+    "img/dentalsmile-1.jpg"
+  ],
+  "hours_rows": [
+    [
+      "Lunes a sábado",
+      "8 a. m. a 8 p. m."
+    ],
+    [
+      "Domingo",
+      "Cerrado"
+    ]
+  ],
+  "services_detail": [
+    [
+      "Urgencias dentales",
+      "Atención el mismo día si algo duele."
+    ],
+    [
+      "Endodoncia",
+      "Tratamiento de conducto sin molestias."
+    ],
+    [
+      "Extracciones",
+      "Muelas del juicio con cuidado."
+    ],
+    [
+      "Curaciones",
+      "Rápidas y bien hechas."
+    ],
+    [
+      "Limpieza dental",
+      "Dientes como nuevos."
+    ],
+    [
+      "Evaluación completa",
+      "Diagnóstico y precios claros."
+    ]
+  ],
+  "services_line": "Odontología general y urgencias.",
+  "why": [
+    [
+      "Urgencias el mismo día",
+      "Te atendemos rápido si algo duele."
+    ],
+    [
+      "Puntualidad",
+      "Te esperamos a la hora de tu cita."
+    ],
+    [
+      "Atención en inglés",
+      "Coordinamos por WhatsApp también en inglés."
+    ]
+  ],
+  "close_line": "Lunes a sábado de 8 a. m. a 8 p. m.",
+  "float": [
+    "Lunes a sábado",
+    "8 a. m. a 8 p. m.",
+    "Urgencias el mismo día"
+  ],
+  "faq": [
+    [
+      "¿Atienden urgencias?",
+      "Sí, el mismo día, de lunes a sábado."
+    ],
+    [
+      "¿Atienden en inglés?",
+      "Sí, también coordinamos la cita en inglés por WhatsApp."
+    ]
+  ],
+  "design": {
+    "hero": "split-mirror",
+    "palette": "limewash-ochre",
+    "type": "lora",
+    "buttons": "arrow",
+    "nav": "nav nav--split",
+    "mark": "wordmark",
+    "services": "numbered",
+    "rhythm": "space"
+  },
+  "reviews_list": []
+}

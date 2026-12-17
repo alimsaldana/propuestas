@@ -1,0 +1,91 @@
+{
+  "name": "Dentístika, Dra. Akemi",
+  "short": "Dentístika",
+  "tagline": "Ortodoncia y odontología",
+  "districts": "Lince",
+  "rating": "5.0",
+  "reviews": 86,
+  "phone": "51980504992",
+  "address": "Av. Arequipa 1860, Edificio IQ, consultorio 1404, Lince",
+  "h1": "Ortodoncia en Lince, explicada paso a paso.",
+  "lead": "La Dra. Akemi atiende en el Edificio IQ de Av. Arequipa, con controles mensuales.",
+  "alt": "Consultorio con sillón dental junto a una ventana amplia",
+  "photos": [
+    "img/dentistika-1.jpg"
+  ],
+  "hours_rows": [
+    [
+      "Lunes, miércoles y viernes",
+      "9 a. m. a 8 p. m."
+    ],
+    [
+      "Sábado",
+      "9 a. m. a 6 p. m."
+    ],
+    [
+      "Martes, jueves y domingo",
+      "Cerrado"
+    ]
+  ],
+  "services_detail": [
+    [
+      "Ortodoncia con brackets",
+      "Controles mensuales y avances visibles."
+    ],
+    [
+      "Evaluación ortodóntica",
+      "Opciones y alternativas para tu caso."
+    ],
+    [
+      "Limpieza dental",
+      "Prevención durante el tratamiento."
+    ],
+    [
+      "Curaciones",
+      "Resinas del color de tu diente."
+    ],
+    [
+      "Atención a niños",
+      "Visitas tranquilas para los más pequeños."
+    ],
+    [
+      "Controles",
+      "Seguimiento puntual de cada etapa."
+    ]
+  ],
+  "services_line": "Ortodoncia y odontología general.",
+  "why": [
+    [
+      "Te explica cada paso",
+      "Opciones y alternativas en palabras simples."
+    ],
+    [
+      "Precios accesibles",
+      "Presupuesto claro desde el inicio."
+    ],
+    [
+      "Para toda la familia",
+      "Adultos y niños con el mismo cuidado."
+    ]
+  ],
+  "close_line": "Lunes, miércoles y viernes de 9 a. m. a 8 p. m., sábados hasta las 6 p. m.",
+  "doctor": {
+    "name": "Dra. Akemi",
+    "short": "la Dra. Akemi",
+    "role": "Ortodoncia y odontología general en Lince",
+    "label": "Su doctora",
+    "text": "Atiende en el Edificio IQ de Av. Arequipa, con controles mensuales para cada tratamiento de ortodoncia.",
+    "photo": false
+  },
+  "design": {
+    "hero": "duo",
+    "palette": "warm-paper-walnut",
+    "type": "literata",
+    "buttons": "tonal",
+    "nav": "nav nav--centre",
+    "mark": "wordmark",
+    "services": "rows",
+    "rhythm": "surface-pairs"
+  },
+  "reviews_list": []
+}

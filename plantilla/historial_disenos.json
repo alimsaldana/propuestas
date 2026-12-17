@@ -1,0 +1,344 @@
+[
+{
+"slug": "carisalud",
+"hero": "atelier-viejo",
+"palette": "teal-viejo",
+"type": "cormorant"
+},
+{
+"slug": "del-pacifico",
+"hero": "photo-right",
+"palette": "white-navy-tab",
+"type": "newsreader",
+"buttons": "pill"
+},
+{
+"slug": "dra-lita-olivera",
+"hero": "split-stack",
+"palette": "linen-harbour",
+"type": "bricolage",
+"buttons": "solid"
+},
+{
+"slug": "complete-dent",
+"hero": "split-mirror",
+"palette": "teal-on-paper",
+"type": "schibsted",
+"buttons": "block"
+},
+{
+"slug": "dentimist",
+"hero": "split-foot",
+"palette": "three-stones",
+"type": "instrument",
+"buttons": "arrow"
+},
+{
+"hero": "centre",
+"palette": "white-link-blue",
+"type": "outfit",
+"buttons": "block",
+"nav": "nav nav--split",
+"mark": "initial",
+"services": "numbered",
+"rhythm": "dark-band",
+"slug": "endodontics"
+},
+{
+"hero": "duo",
+"palette": "warm-paper-walnut",
+"type": "literata",
+"buttons": "tonal",
+"nav": "nav nav--centre",
+"mark": "wordmark",
+"services": "rows",
+"rhythm": "surface-pairs",
+"slug": "dentistika"
+},
+{
+"hero": "brand-type",
+"palette": "putty-black-teal",
+"type": "garamond",
+"buttons": "pill",
+"nav": "nav nav--split",
+"mark": "stack",
+"services": "rows",
+"rhythm": "space",
+"slug": "radiante-kids"
+},
+{
+"hero": "type",
+"palette": "mint-pink-accounts",
+"type": "besley",
+"buttons": "solid",
+"nav": "nav nav--centre",
+"mark": "ring",
+"services": "cards",
+"rhythm": "dark-band",
+"slug": "olen"
+},
+{
+"hero": "brand-split",
+"palette": "plaster-rose",
+"type": "hanken",
+"buttons": "solid",
+"nav": "nav nav--split",
+"mark": "stack",
+"services": "numbered",
+"rhythm": "dark-band",
+"slug": "marysol-herrera"
+},
+{
+"hero": "brand-statement",
+"palette": "cool-white-slate",
+"type": "fraunces",
+"buttons": "pill",
+"nav": "nav",
+"mark": "dots",
+"services": "rows",
+"rhythm": "dark-band",
+"slug": "ds-clinica"
+},
+{
+"hero": "statement",
+"palette": "olive-on-bone",
+"type": "source-serif",
+"buttons": "tonal",
+"nav": "nav nav--split",
+"mark": "stack",
+"services": "numbered",
+"rhythm": "surface-pairs",
+"slug": "veronica-reque"
+},
+{
+"hero": "split-mirror",
+"palette": "limewash-ochre",
+"type": "lora",
+"buttons": "arrow",
+"nav": "nav nav--split",
+"mark": "wordmark",
+"services": "numbered",
+"rhythm": "space",
+"slug": "dental-smile-miraflores"
+},
+{
+"hero": "brand-duo",
+"palette": "clay-pine",
+"type": "albert",
+"buttons": "solid",
+"nav": "nav nav--centre",
+"mark": "arc",
+"services": "rows",
+"rhythm": "space",
+"slug": "dentios"
+},
+{
+"hero": "duo",
+"palette": "swap-pastels",
+"type": "gabarito",
+"buttons": "block",
+"nav": "nav nav--split",
+"mark": "dots",
+"services": "rows",
+"rhythm": "space",
+"slug": "designer-peru"
+},
+{
+"services": "rows",
+"hero": "brand-mirror",
+"palette": "linen-harbour",
+"type": "newsreader",
+"buttons": "tonal",
+"nav": "nav nav--centre",
+"mark": "ring",
+"rhythm": "dark-band",
+"slug": "sonia-oliva"
+},
+{
+"services": "rows",
+"hero": "brand-type",
+"palette": "teal-on-paper",
+"type": "red-hat",
+"buttons": "tonal",
+"nav": "nav nav--centre",
+"mark": "ring",
+"rhythm": "space",
+"slug": "dentisalud"
+},
+{
+"hero": "brand-mirror",
+"palette": "plaster-rose",
+"services": "cards",
+"type": "onest",
+"buttons": "arrow",
+"nav": "nav",
+"mark": "dots",
+"rhythm": "dark-band",
+"slug": "ana-romero"
+},
+{
+"hero": "brand-mirror",
+"palette": "clay-pine",
+"type": "literata",
+"services": "cards",
+"buttons": "pill",
+"nav": "nav nav--centre",
+"mark": "ring",
+"rhythm": "dark-band",
+"slug": "monica-rubio"
+},
+{
+"hero": "brand-split",
+"palette": "plaster-rose",
+"type": "besley",
+"services": "rows",
+"buttons": "tonal",
+"nav": "nav",
+"mark": "dots",
+"rhythm": "space",
+"slug": "gabriela-lopez"
+},
+{
+"hero": "brand-mirror",
+"palette": "cool-white-slate",
+"type": "manrope",
+"services": "numbered",
+"buttons": "solid",
+"nav": "nav nav--split",
+"mark": "stack",
+"rhythm": "dark-band",
+"slug": "dentalles"
+},
+{
+"hero": "brand-mirror",
+"palette": "warm-paper-walnut",
+"type": "garamond",
+"services": "rows",
+"buttons": "arrow",
+"nav": "nav nav--centre",
+"mark": "wordmark",
+"rhythm": "surface-pairs",
+"slug": "sharon-riveira"
+},
+{
+"hero": "brand-split",
+"palette": "linen-harbour",
+"type": "schibsted",
+"services": "cards",
+"buttons": "block",
+"nav": "nav nav--split",
+"mark": "arc",
+"rhythm": "space",
+"slug": "mishelle-zapata"
+},
+{
+"hero": "duo",
+"palette": "limewash-ochre",
+"type": "work-sans",
+"services": "cards",
+"buttons": "tonal",
+"nav": "nav",
+"mark": "dots",
+"rhythm": "surface-pairs",
+"slug": "murielz"
+},
+{
+"hero": "centre",
+"palette": "white-link-blue",
+"type": "figtree",
+"services": "rows",
+"buttons": "solid",
+"nav": "nav nav--split",
+"mark": "arc",
+"rhythm": "space",
+"slug": "tremolada"
+},
+{
+"hero": "split-stack",
+"palette": "white-navy-tab",
+"type": "instrument",
+"services": "numbered",
+"buttons": "block",
+"nav": "nav nav--centre",
+"mark": "initial",
+"rhythm": "dark-band",
+"slug": "apaza"
+},
+{
+"hero": "split",
+"palette": "rose-grey-green",
+"type": "rethink",
+"services": "cards",
+"buttons": "arrow",
+"nav": "nav nav--centre",
+"mark": "wordmark",
+"rhythm": "space",
+"slug": "vienna"
+},
+{
+"hero": "split-foot",
+"palette": "stone-blueprint",
+"type": "gabarito",
+"services": "rows",
+"buttons": "pill",
+"nav": "nav nav--split",
+"mark": "stack",
+"rhythm": "dark-band",
+"slug": "gracia-dent"
+},
+{
+"hero": "brand-mirror",
+"palette": "three-stones",
+"type": "bricolage",
+"services": "cards",
+"buttons": "block",
+"nav": "nav",
+"mark": "ring",
+"rhythm": "space",
+"slug": "quezada"
+},
+{
+"hero": "brand-split",
+"palette": "putty-black-teal",
+"type": "fraunces",
+"services": "numbered",
+"buttons": "arrow",
+"nav": "nav nav--centre",
+"mark": "wordmark",
+"rhythm": "dark-band",
+"slug": "disena"
+},
+{
+"hero": "split-mirror",
+"palette": "mint-pink-accounts",
+"type": "source-serif",
+"services": "rows",
+"buttons": "pill",
+"nav": "nav nav--centre",
+"mark": "wordmark",
+"rhythm": "surface-pairs",
+"slug": "icono"
+},
+{
+"hero": "brand-mirror",
+"palette": "swap-pastels",
+"type": "lora",
+"services": "rows",
+"rhythm": "space",
+"buttons": "solid",
+"nav": "nav nav--centre",
+"mark": "stack",
+"slug": "chang"
+},
+{
+"hero": "brand-duo",
+"palette": "olive-on-bone",
+"type": "red-hat",
+"services": "numbered",
+"rhythm": "space",
+"buttons": "pill",
+"nav": "nav",
+"mark": "dots",
+"slug": "reyna"
+}
+]

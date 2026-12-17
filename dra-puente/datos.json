@@ -1,0 +1,86 @@
+{
+  "name": "Dra. Puente",
+  "tagline": "Odontopediatra",
+  "districts": "San Borja",
+  "rating": "5.0",
+  "reviews": 56,
+  "phone": "51941717964",
+  "address": "Av. Aviación, San Borja",
+  "h1": "Dentista para niños en San Borja.",
+  "lead": "Atención paciente que les quita el miedo a los más pequeños.",
+  "alt": "Dra. Puente",
+  "photos": [],
+  "hours_rows": [
+    [
+      "Lunes a sábado",
+      "Previa cita"
+    ]
+  ],
+  "services_detail": [
+    [
+      "Primera visita del bebé",
+      "Una consulta tranquila para conocerse."
+    ],
+    [
+      "Limpieza y flúor",
+      "Dientes fuertes y sin caries."
+    ],
+    [
+      "Sellantes",
+      "Protección para las muelas nuevas."
+    ],
+    [
+      "Curaciones",
+      "Con calma y explicando cada paso."
+    ],
+    [
+      "Tratamientos largos sin miedo",
+      "Paso a paso, al ritmo de cada niño."
+    ],
+    [
+      "Urgencias",
+      "Atención si hay un golpe o dolor."
+    ]
+  ],
+  "services_line": "Odontopediatría para bebés y niños.",
+  "why": [
+    [
+      "Diagnóstico completo",
+      "Te explicamos qué tiene tu hijo y qué haremos, paso a paso."
+    ],
+    [
+      "Trato suave y paciente",
+      "Niños que llegaban con miedo hoy vienen contentos."
+    ],
+    [
+      "Disponible cuando la necesitas",
+      "Coordinamos la cita contigo por WhatsApp."
+    ]
+  ],
+  "close_line": "Lunes a sábado, previa cita por WhatsApp.",
+  "doctor": {
+    "name": "Dra. Puente",
+    "short": "la Dra. Puente",
+    "role": "Odontopediatra en San Borja",
+    "label": "Su doctora",
+    "text": "Atiende a bebés y niños en San Borja, con citas coordinadas por WhatsApp.",
+    "photo": false
+  },
+  "faq": [
+    [
+      "¿Desde qué edad atienden?",
+      "Desde bebés, con una primera visita tranquila para conocerse."
+    ]
+  ],
+  "design": {
+    "hero": "brand-type",
+    "palette": "linen-harbour",
+    "type": "work-sans",
+    "buttons": "arrow",
+    "nav": "nav",
+    "mark": "initial",
+    "services": "numbered",
+    "rhythm": "dark-band"
+  },
+  "reviews_list": []
+}

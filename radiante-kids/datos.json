@@ -1,0 +1,82 @@
+{
+  "name": "Radiante Kids",
+  "tagline": "Odontopediatría",
+  "districts": "Surco",
+  "rating": "4.7",
+  "reviews": 45,
+  "phone": "51965762977",
+  "address": "Jr. Ayabaca 393, Santiago de Surco",
+  "h1": "Dentista para niños en Surco.",
+  "lead": "Un espacio pensado para niños y bebés, de lunes a sábado hasta las 8 p. m.",
+  "alt": "Radiante Kids",
+  "photos": [],
+  "hours_rows": [
+    [
+      "Lunes a sábado",
+      "9 a. m. a 8 p. m."
+    ],
+    [
+      "Domingo",
+      "Cerrado"
+    ]
+  ],
+  "services_detail": [
+    [
+      "Primera consulta del bebé",
+      "Desde los primeros meses, con calma."
+    ],
+    [
+      "Limpieza y flúor",
+      "Dientes fuertes y sin caries."
+    ],
+    [
+      "Sellantes",
+      "Protección para las muelas nuevas."
+    ],
+    [
+      "Curaciones",
+      "Con técnicas amables para niños."
+    ],
+    [
+      "Control y prevención",
+      "Revisiones para cada etapa."
+    ],
+    [
+      "Urgencias",
+      "Golpes y dolor, atendidos pronto."
+    ]
+  ],
+  "services_line": "Odontopediatría para bebés y niños.",
+  "why": [
+    [
+      "Pensado para niños",
+      "Colores, juegos y un trato cálido."
+    ],
+    [
+      "Desde bebés",
+      "Primeras consultas con calma y paciencia."
+    ],
+    [
+      "Papás tranquilos",
+      "Explicamos cada paso a la familia."
+    ]
+  ],
+  "close_line": "Lunes a sábado de 9 a. m. a 8 p. m.",
+  "faq": [
+    [
+      "¿Desde qué edad atienden?",
+      "Desde bebés, con una primera visita tranquila para conocerse."
+    ]
+  ],
+  "design": {
+    "hero": "brand-type",
+    "palette": "putty-black-teal",
+    "type": "garamond",
+    "buttons": "pill",
+    "nav": "nav nav--split",
+    "mark": "stack",
+    "services": "rows",
+    "rhythm": "space"
+  },
+  "reviews_list": []
+}

@@ -1,0 +1,101 @@
+{
+  "name": "Dra. Lita Olivera",
+  "tagline": "Odontopediatra",
+  "districts": "Surquillo",
+  "rating": "5.0",
+  "reviews": 9,
+  "phone": "51987728258",
+  "address": "Calle Las Tiendas, Surquillo",
+  "h1": "Odontopediatra en Surquillo, con paciencia infinita.",
+  "lead": "Bebés y niños en un consultorio pensado para ellos, de lunes a sábado.",
+  "alt": "Consultorio infantil con sillón dental y juguetes",
+  "photos": [
+    "img/dra-lita-olivera-1.jpg"
+  ],
+  "hours_rows": [
+    [
+      "Lunes a viernes",
+      "8 a. m. a 8 p. m."
+    ],
+    [
+      "Sábado",
+      "8 a. m. a 6 p. m."
+    ],
+    [
+      "Domingo",
+      "Cerrado"
+    ]
+  ],
+  "services_detail": [
+    [
+      "Atención de bebés",
+      "Primera visita desde el primer diente."
+    ],
+    [
+      "Control y prevención",
+      "Revisiones para cuidar cada etapa."
+    ],
+    [
+      "Limpieza y flúor",
+      "Dientes fuertes y sin caries."
+    ],
+    [
+      "Curaciones",
+      "Con calma y explicando cada paso."
+    ],
+    [
+      "Sellantes",
+      "Protección para las muelas nuevas."
+    ],
+    [
+      "Urgencias pediátricas",
+      "Golpes y dolor, el mismo día."
+    ]
+  ],
+  "services_line": "Odontopediatría desde el primer diente.",
+  "why": [
+    [
+      "Especialista en niños",
+      "Toda la consulta está pensada para los más pequeños."
+    ],
+    [
+      "Equipos modernos",
+      "Materiales y productos de primera línea."
+    ],
+    [
+      "Horario para papás que trabajan",
+      "Lunes a viernes hasta las 8 p. m. y sábados."
+    ]
+  ],
+  "close_line": "Lunes a viernes de 8 a. m. a 8 p. m., sábados hasta las 6 p. m.",
+  "float": [
+    "Sábados",
+    "8 a. m. a 6 p. m.",
+    "Atención para bebés y niños"
+  ],
+  "doctor": {
+    "name": "Dra. Lita Olivera",
+    "short": "la Dra. Lita",
+    "role": "Odontopediatra en Surquillo",
+    "label": "Su doctora",
+    "text": "Atiende a bebés y niños en un consultorio pensado para ellos, de lunes a sábado.",
+    "photo": false
+  },
+  "faq": [
+    [
+      "¿Desde qué edad atienden?",
+      "Desde bebés, con una primera visita tranquila para conocerse."
+    ]
+  ],
+  "design": {
+    "hero": "split-stack",
+    "palette": "linen-harbour",
+    "type": "bricolage",
+    "buttons": "solid",
+    "nav": "nav nav--split",
+    "mark": "ring",
+    "services": "rows",
+    "rhythm": "dark-band"
+  },
+  "reviews_list": []
+}

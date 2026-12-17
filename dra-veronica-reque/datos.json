@@ -1,0 +1,91 @@
+{
+  "name": "Dental Dra. Verónica Reque y Asociados",
+  "short": "Dra. Verónica Reque",
+  "tagline": "Odontología estética",
+  "districts": "Surquillo",
+  "rating": "5.0",
+  "reviews": 17,
+  "phone": "51957221021",
+  "address": "Gómez del Carpio 194, Surquillo",
+  "h1": "Odontología estética en Surquillo.",
+  "lead": "Atención personalizada todos los días, incluso domingos, en Gómez del Carpio.",
+  "alt": "Dra. Verónica Reque",
+  "photos": [],
+  "hours_rows": [
+    [
+      "Lunes a sábado",
+      "8 a. m. a 10 p. m."
+    ],
+    [
+      "Domingo",
+      "9 a. m. a 7 p. m."
+    ]
+  ],
+  "services_detail": [
+    [
+      "Blanqueamiento dental",
+      "Una sonrisa más clara, cuidando el esmalte."
+    ],
+    [
+      "Diseño de sonrisa",
+      "Un plan estético a tu medida."
+    ],
+    [
+      "Carillas",
+      "Forma y color más parejos."
+    ],
+    [
+      "Limpieza dental",
+      "Profunda y cuidadosa."
+    ],
+    [
+      "Curaciones",
+      "Resinas del color de tu diente."
+    ],
+    [
+      "Evaluación completa",
+      "Diagnóstico y plan claro."
+    ]
+  ],
+  "services_line": "Estética y odontología general.",
+  "why": [
+    [
+      "Atención personalizada",
+      "Seguimiento individual de cada paciente."
+    ],
+    [
+      "Abierto todos los días",
+      "Lunes a sábado hasta las 10 p. m. y domingos."
+    ],
+    [
+      "Confianza",
+      "Pacientes que la recomiendan por su responsabilidad."
+    ]
+  ],
+  "close_line": "Lunes a sábado de 8 a. m. a 10 p. m., domingos de 9 a. m. a 7 p. m.",
+  "doctor": {
+    "name": "Dra. Verónica Reque",
+    "short": "la Dra. Verónica",
+    "role": "Odontología estética en Surquillo",
+    "label": "Su doctora",
+    "text": "Atiende con su equipo en Gómez del Carpio 194, todos los días de la semana.",
+    "photo": false
+  },
+  "faq": [
+    [
+      "¿Atienden los domingos?",
+      "Sí, los domingos de 9 a. m. a 7 p. m."
+    ]
+  ],
+  "design": {
+    "hero": "statement",
+    "palette": "olive-on-bone",
+    "type": "source-serif",
+    "buttons": "tonal",
+    "nav": "nav nav--split",
+    "mark": "stack",
+    "services": "numbered",
+    "rhythm": "surface-pairs"
+  },
+  "reviews_list": []
+}

@@ -1,0 +1,87 @@
+{
+  "name": "Dentimist",
+  "tagline": "Consultorio odontológico",
+  "districts": "Barranco",
+  "rating": "5.0",
+  "reviews": 63,
+  "phone": "51941449776",
+  "address": "Jr. Buenaventura Aguirre 101, Barranco",
+  "h1": "Odontología cuidadosa en Barranco.",
+  "lead": "Limpieza, blanqueamiento y curaciones en Jr. Buenaventura Aguirre, con seguimiento después de cada cita.",
+  "alt": "Sillón dental en el consultorio de Dentimist",
+  "photos": [
+    "img/dentimist-1.jpg"
+  ],
+  "hours_rows": [
+    [
+      "Lunes a viernes",
+      "9 a. m. a 9 p. m."
+    ],
+    [
+      "Sábado",
+      "9 a. m. a 7 p. m."
+    ],
+    [
+      "Domingo",
+      "Cerrado"
+    ]
+  ],
+  "services_detail": [
+    [
+      "Limpieza dental",
+      "Profunda y sin apuro."
+    ],
+    [
+      "Blanqueamiento",
+      "Resultados visibles y cuidando el esmalte."
+    ],
+    [
+      "Curaciones",
+      "Detectamos y tratamos caries a tiempo."
+    ],
+    [
+      "Coronas",
+      "Revisión y reparación de coronas."
+    ],
+    [
+      "Evaluación completa",
+      "Respondemos todas tus preguntas."
+    ],
+    [
+      "Urgencias dentales",
+      "Te atendemos rápido si algo se rompe."
+    ]
+  ],
+  "services_line": "Odontología general en el centro de Barranco.",
+  "why": [
+    [
+      "Seguimiento real",
+      "Te escribimos después de tu tratamiento para ver cómo sigues."
+    ],
+    [
+      "Todo explicado",
+      "Resolvemos tus preguntas antes de empezar."
+    ],
+    [
+      "En el centro de Barranco",
+      "Jr. Buenaventura Aguirre 101."
+    ]
+  ],
+  "close_line": "Lunes a viernes de 9 a. m. a 9 p. m., sábados hasta las 7 p. m.",
+  "float": [
+    "Lunes a viernes",
+    "9 a. m. a 9 p. m.",
+    "Citas también los sábados"
+  ],
+  "design": {
+    "hero": "split-foot",
+    "palette": "three-stones",
+    "type": "instrument",
+    "buttons": "arrow",
+    "nav": "nav nav--split",
+    "mark": "dots",
+    "services": "rows",
+    "rhythm": "dark-band"
+  },
+  "reviews_list": []
+}

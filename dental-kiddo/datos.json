@@ -1,0 +1,86 @@
+{
+  "name": "Dental Kiddo",
+  "tagline": "Odontopediatría, ortopedia y ortodoncia",
+  "districts": "Miraflores",
+  "rating": "5.0",
+  "reviews": 69,
+  "phone": "51973440008",
+  "address": "Calle Enrique Palacios 360, oficina 210, Miraflores",
+  "h1": "Odontopediatría en Miraflores, sin miedo.",
+  "lead": "Ortopedia, ortodoncia y prevención para niños que vuelven felices.",
+  "alt": "Dental Kiddo",
+  "photos": [],
+  "hours_rows": [
+    [
+      "Lunes a viernes",
+      "9 a. m. a 7 p. m."
+    ],
+    [
+      "Sábado",
+      "Hasta las 6 p. m."
+    ]
+  ],
+  "services_detail": [
+    [
+      "Primera consulta del bebé",
+      "Una visita tranquila para conocerse."
+    ],
+    [
+      "Prevención y flúor",
+      "Dientes fuertes y sin caries."
+    ],
+    [
+      "Curaciones sin miedo",
+      "Con calma y explicando cada paso."
+    ],
+    [
+      "Ortopedia maxilar",
+      "Para guiar el crecimiento de los maxilares."
+    ],
+    [
+      "Ortodoncia infantil y juvenil",
+      "Brackets y aparatos pensados para su edad."
+    ],
+    [
+      "Urgencias pediátricas",
+      "Atención si hay un golpe o dolor."
+    ]
+  ],
+  "services_line": "Todo lo que la sonrisa de tu hijo necesita.",
+  "why": [
+    [
+      "Confianza antes que tratamiento",
+      "Primero conocemos a tu hijo y luego empezamos. Así se pierde el miedo."
+    ],
+    [
+      "Especialistas en niños",
+      "Odontopediatras y ortodoncistas que trabajan juntos en un solo lugar."
+    ],
+    [
+      "Familias que vienen de lejos",
+      "Pacientes que viajan incluso desde provincia para atenderse aquí."
+    ]
+  ],
+  "close_line": "Lunes a viernes de 9 a. m. a 7 p. m., sábados hasta las 6 p. m.",
+  "faq": [
+    [
+      "¿Desde qué edad atienden?",
+      "Desde bebés, con una primera visita tranquila para conocerse."
+    ],
+    [
+      "¿Hacen ortodoncia para niños?",
+      "Sí, ortopedia maxilar y ortodoncia infantil y juvenil."
+    ]
+  ],
+  "design": {
+    "hero": "brand-statement",
+    "palette": "clay-pine",
+    "type": "figtree",
+    "buttons": "tonal",
+    "nav": "nav nav--centre",
+    "mark": "arc",
+    "services": "cards",
+    "rhythm": "surface-pairs"
+  },
+  "reviews_list": []
+}

@@ -1,0 +1,72 @@
+{
+  "name": "Carisalud",
+  "tagline": "Odontología general",
+  "districts": "San Borja",
+  "rating": "5.0",
+  "reviews": 21,
+  "phone": "51989187191",
+  "address": "Jr. Pietro Marchand 260, San Borja",
+  "h1": "Consultorio dental en San Borja.",
+  "lead": "Atención meticulosa, paciente y cercana en cada cita.",
+  "alt": "Carisalud",
+  "photos": [],
+  "hours_rows": [
+    [
+      "Citas",
+      "Previa cita por WhatsApp"
+    ]
+  ],
+  "services_detail": [
+    [
+      "Limpieza dental profunda",
+      "Con calma y precisión."
+    ],
+    [
+      "Evaluación completa",
+      "Diagnóstico y plan claro."
+    ],
+    [
+      "Curaciones estéticas",
+      "Resinas del color de tu diente."
+    ],
+    [
+      "Blanqueamiento",
+      "Una sonrisa más clara, cuidando el esmalte."
+    ],
+    [
+      "Prótesis",
+      "Fijas y removibles, a tu medida."
+    ],
+    [
+      "Odontología preventiva",
+      "Controles para evitar problemas."
+    ]
+  ],
+  "services_line": "Cuidamos cada detalle de tu sonrisa.",
+  "why": [
+    [
+      "Meticulosos en cada detalle",
+      "Tratamientos hechos con calma y precisión."
+    ],
+    [
+      "Te sentirás cómodo",
+      "Un trato amable y paciente de principio a fin."
+    ],
+    [
+      "Ubicación céntrica",
+      "Jr. Pietro Marchand 260, San Borja."
+    ]
+  ],
+  "close_line": "Atención previa cita: escríbenos y coordinamos el día.",
+  "design": {
+    "hero": "type",
+    "palette": "teal-on-paper",
+    "type": "lora",
+    "buttons": "solid",
+    "nav": "nav nav--centre",
+    "mark": "dots",
+    "services": "rows",
+    "rhythm": "surface-pairs"
+  },
+  "reviews_list": []
+}

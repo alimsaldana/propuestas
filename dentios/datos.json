@@ -1,0 +1,79 @@
+{
+  "name": "Consultorio Odontológico Dentios",
+  "short": "Dentios",
+  "tagline": "Consultorio odontológico",
+  "districts": "Pueblo Libre",
+  "rating": "5.0",
+  "reviews": 31,
+  "phone": "51967440066",
+  "address": "Jr. Domingo Nieto 139, Pueblo Libre",
+  "h1": "Consultorio odontológico en Pueblo Libre.",
+  "lead": "Muelas del juicio, ortodoncia y urgencias en Jr. Domingo Nieto, de lunes a sábado.",
+  "alt": "Fachada del consultorio Dentios con letrero iluminado",
+  "photos": [
+    "img/dentios-1.jpg"
+  ],
+  "hours_rows": [
+    [
+      "Lunes a sábado",
+      "9 a. m. a 6 p. m."
+    ],
+    [
+      "Domingo",
+      "Cerrado"
+    ]
+  ],
+  "services_detail": [
+    [
+      "Muelas del juicio",
+      "Extracciones cuidadosas y sin secuelas."
+    ],
+    [
+      "Ortodoncia",
+      "Brackets con controles puntuales."
+    ],
+    [
+      "Urgencias",
+      "Atención cálida cuando más lo necesitas."
+    ],
+    [
+      "Curaciones",
+      "Resinas del color de tu diente."
+    ],
+    [
+      "Limpieza dental",
+      "Prevención cada seis meses."
+    ],
+    [
+      "Evaluación completa",
+      "Diagnóstico y plan claro."
+    ]
+  ],
+  "services_line": "Odontología general y especializada.",
+  "why": [
+    [
+      "Extracciones sin complicaciones",
+      "Pacientes que vuelven para su segunda muela."
+    ],
+    [
+      "Urgencias",
+      "Te atendemos cuando más lo necesitas."
+    ],
+    [
+      "Ortodoncia con seguimiento",
+      "Controles puntuales durante todo el tratamiento."
+    ]
+  ],
+  "close_line": "Lunes a sábado de 9 a. m. a 6 p. m.",
+  "design": {
+    "hero": "brand-duo",
+    "palette": "clay-pine",
+    "type": "albert",
+    "buttons": "solid",
+    "nav": "nav nav--centre",
+    "mark": "arc",
+    "services": "rows",
+    "rhythm": "space"
+  },
+  "reviews_list": []
+}

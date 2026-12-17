@@ -1,0 +1,82 @@
+{
+  "name": "Always Smile Kids",
+  "tagline": "Odontopediatría",
+  "districts": "Miraflores",
+  "rating": "5.0",
+  "reviews": 48,
+  "phone": "51938532722",
+  "address": "Av. José Larco 345, oficina 808, Miraflores",
+  "h1": "Odontopediatría en Miraflores para tu bebé.",
+  "lead": "Primero jugamos y conversamos, y después cuidamos su sonrisa.",
+  "alt": "Always Smile Kids",
+  "photos": [],
+  "hours_rows": [
+    [
+      "Lunes a viernes",
+      "9 a. m. a 7 p. m."
+    ],
+    [
+      "Sábado",
+      "Hasta las 4 p. m."
+    ]
+  ],
+  "services_detail": [
+    [
+      "Primera visita del bebé",
+      "Una consulta tranquila para conocerse."
+    ],
+    [
+      "Control y prevención",
+      "Revisiones para cuidar cada etapa."
+    ],
+    [
+      "Limpieza y flúor",
+      "Dientes fuertes y sin caries."
+    ],
+    [
+      "Curaciones",
+      "Con calma y explicando cada paso."
+    ],
+    [
+      "Sellantes",
+      "Protección para las muelas nuevas."
+    ],
+    [
+      "Urgencias pediátricas",
+      "Atención si hay un golpe o dolor."
+    ]
+  ],
+  "services_line": "Odontopediatría para bebés y niños.",
+  "why": [
+    [
+      "Primero, que se sienta en casa",
+      "Jugamos y conversamos con tu hijo antes de empezar."
+    ],
+    [
+      "Paciencia de verdad",
+      "Bebés y niños atendidos con calma y cariño."
+    ],
+    [
+      "Consultorio impecable",
+      "Un espacio cómodo y pensado para los más pequeños."
+    ]
+  ],
+  "close_line": "Lunes a viernes de 9 a. m. a 7 p. m., sábados hasta las 4 p. m.",
+  "faq": [
+    [
+      "¿Desde qué edad atienden?",
+      "Desde bebés, con una primera visita tranquila para conocerse."
+    ]
+  ],
+  "design": {
+    "hero": "brand-type",
+    "palette": "swap-pastels",
+    "type": "rethink",
+    "buttons": "pill",
+    "nav": "nav nav--split",
+    "mark": "ring",
+    "services": "cards",
+    "rhythm": "space"
+  },
+  "reviews_list": []
+}

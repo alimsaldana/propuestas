@@ -1,0 +1,72 @@
+{
+  "name": "Brackets Perú",
+  "tagline": "Ortodoncia y brackets",
+  "districts": "Surco",
+  "rating": "4.9",
+  "reviews": 30,
+  "phone": "51941055118",
+  "address": "Av. Santiago de Surco, Mz. A lote 8, Santiago de Surco",
+  "h1": "Brackets y ortodoncia en Surco.",
+  "lead": "Un plan claro desde el primer día, explicado paso a paso.",
+  "alt": "Brackets Perú",
+  "photos": [],
+  "hours_rows": [
+    [
+      "Lunes a sábado",
+      "9 a. m. a 9 p. m."
+    ]
+  ],
+  "services_detail": [
+    [
+      "Brackets metálicos",
+      "La opción clásica para alinear los dientes."
+    ],
+    [
+      "Brackets estéticos",
+      "Menos visibles, del color del diente."
+    ],
+    [
+      "Alineadores",
+      "Férulas transparentes que se cambian por etapas."
+    ],
+    [
+      "Ortodoncia para adolescentes",
+      "Controles pensados para su edad."
+    ],
+    [
+      "Retenedores",
+      "Para mantener el resultado."
+    ],
+    [
+      "Evaluación de ortodoncia",
+      "Un plan claro antes de empezar."
+    ]
+  ],
+  "services_line": "Tu ortodoncia, con un plan claro.",
+  "why": [
+    [
+      "Plan explicado paso a paso",
+      "Sabes desde el inicio cuánto dura tu tratamiento y qué esperar."
+    ],
+    [
+      "Ideal si te da nervios",
+      "Un equipo amable que te hace sentir tranquilo en cada control."
+    ],
+    [
+      "Horario amplio",
+      "Lunes a sábado de 9 a. m. a 9 p. m."
+    ]
+  ],
+  "close_line": "Lunes a sábado de 9 a. m. a 9 p. m.",
+  "design": {
+    "hero": "statement",
+    "palette": "stone-blueprint",
+    "type": "manrope",
+    "buttons": "block",
+    "nav": "nav",
+    "mark": "arc",
+    "services": "numbered",
+    "rhythm": "dark-band"
+  },
+  "reviews_list": []
+}

@@ -1,0 +1,77 @@
+{
+  "name": "OLEN consultorio dental",
+  "short": "OLEN",
+  "tagline": "Consultorio dental",
+  "districts": "La Molina",
+  "rating": "5.0",
+  "reviews": 34,
+  "phone": "51914230431",
+  "address": "Jr. Manuel Scorza 258, La Molina",
+  "h1": "Consultorio dental en La Molina.",
+  "lead": "Puntualidad y explicaciones claras antes de cada tratamiento, de lunes a sábado.",
+  "alt": "OLEN consultorio dental",
+  "photos": [],
+  "hours_rows": [
+    [
+      "Lunes a sábado",
+      "9:30 a. m. a 9 p. m."
+    ],
+    [
+      "Domingo",
+      "Cerrado"
+    ]
+  ],
+  "services_detail": [
+    [
+      "Evaluación y limpieza",
+      "Diagnóstico claro desde la primera cita."
+    ],
+    [
+      "Muelas del juicio",
+      "Extracciones cuidadosas y sin apuro."
+    ],
+    [
+      "Curaciones",
+      "Resinas del color de tu diente."
+    ],
+    [
+      "Endodoncia",
+      "Tratamiento de conducto explicado paso a paso."
+    ],
+    [
+      "Prótesis",
+      "Fijas y removibles, a tu medida."
+    ],
+    [
+      "Blanqueamiento",
+      "Una sonrisa más clara, cuidando el esmalte."
+    ]
+  ],
+  "services_line": "Odontología general con trato cercano.",
+  "why": [
+    [
+      "Puntualidad",
+      "Tu cita empieza a la hora acordada."
+    ],
+    [
+      "Todo explicado",
+      "Resolvemos tus dudas antes de empezar."
+    ],
+    [
+      "Seguimiento",
+      "Recomendaciones claras después del tratamiento."
+    ]
+  ],
+  "close_line": "Lunes a sábado de 9:30 a. m. a 9 p. m.",
+  "design": {
+    "hero": "type",
+    "palette": "mint-pink-accounts",
+    "type": "besley",
+    "buttons": "solid",
+    "nav": "nav nav--centre",
+    "mark": "ring",
+    "services": "cards",
+    "rhythm": "dark-band"
+  },
+  "reviews_list": []
+}

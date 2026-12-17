@@ -1,0 +1,85 @@
+{
+  "name": "Clínica Odontológica Endodontics",
+  "short": "Endodontics",
+  "tagline": "Endodoncia y odontología general",
+  "districts": "Surco",
+  "rating": "5.0",
+  "reviews": 243,
+  "phone": "51973480719",
+  "address": "Calle María Parado de Bellido Mz E Lt 3, Santiago de Surco",
+  "h1": "Endodoncia y odontología general en Surco.",
+  "lead": "Tratamientos de conducto explicados paso a paso, de lunes a sábado hasta las 9 p. m.",
+  "alt": "Consultorio con sillón dental, escritorio y diplomas en la pared",
+  "photos": [
+    "img/endodontics-1.jpg"
+  ],
+  "hours_rows": [
+    [
+      "Lunes a sábado",
+      "9 a. m. a 9 p. m."
+    ],
+    [
+      "Domingo",
+      "Cerrado"
+    ]
+  ],
+  "services_detail": [
+    [
+      "Endodoncia",
+      "Tratamiento de conducto para salvar tu diente."
+    ],
+    [
+      "Curaciones",
+      "Resinas del color de tu diente."
+    ],
+    [
+      "Coronas",
+      "Restauraciones firmes y naturales."
+    ],
+    [
+      "Limpieza dental",
+      "Prevención y control cada seis meses."
+    ],
+    [
+      "Atención a niños",
+      "Con paciencia y calma desde pequeños."
+    ],
+    [
+      "Evaluación completa",
+      "Diagnóstico y plan de tratamiento claro."
+    ]
+  ],
+  "services_line": "Odontología general y especializada.",
+  "why": [
+    [
+      "Paciencia con todos",
+      "Pacientes de todas las edades, incluso niños pequeños."
+    ],
+    [
+      "Todo explicado",
+      "Opciones y costos claros antes de empezar."
+    ],
+    [
+      "Horario amplio",
+      "Lunes a sábado de 9 a. m. a 9 p. m."
+    ]
+  ],
+  "close_line": "Lunes a sábado de 9 a. m. a 9 p. m.",
+  "faq": [
+    [
+      "¿Atienden a niños?",
+      "Sí, pacientes de todas las edades, incluso niños pequeños."
+    ]
+  ],
+  "design": {
+    "hero": "centre",
+    "palette": "white-link-blue",
+    "type": "outfit",
+    "buttons": "block",
+    "nav": "nav nav--split",
+    "mark": "initial",
+    "services": "numbered",
+    "rhythm": "dark-band"
+  },
+  "reviews_list": []
+}

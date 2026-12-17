@@ -1,0 +1,77 @@
+{
+  "name": "SHIRO Periodoncia & Implantes",
+  "short": "SHIRO",
+  "tagline": "Periodoncia e implantes",
+  "districts": "San Borja",
+  "rating": "5.0",
+  "reviews": 19,
+  "phone": "51962786926",
+  "address": "Jr. Juan Gris 251, San Borja",
+  "h1": "Implantes y periodoncia en San Borja.",
+  "lead": "Especialistas que explican cada procedimiento para que llegues tranquilo.",
+  "alt": "SHIRO Periodoncia & Implantes",
+  "photos": [],
+  "hours_rows": [
+    [
+      "Lunes a viernes",
+      "9 a. m. a 5 p. m."
+    ],
+    [
+      "Sábado",
+      "Hasta las 12 m."
+    ]
+  ],
+  "services_detail": [
+    [
+      "Implantes dentales",
+      "Para reemplazar piezas perdidas."
+    ],
+    [
+      "Tratamiento de encías",
+      "Para encías inflamadas o que sangran."
+    ],
+    [
+      "Injertos y regeneración",
+      "Para recuperar hueso o encía."
+    ],
+    [
+      "Limpieza periodontal",
+      "Limpieza profunda bajo la encía."
+    ],
+    [
+      "Prótesis sobre implantes",
+      "Dientes fijos sobre implantes."
+    ],
+    [
+      "Evaluación especializada",
+      "Diagnóstico con especialistas en periodoncia."
+    ]
+  ],
+  "services_line": "Especialistas en lo que hacemos.",
+  "why": [
+    [
+      "Especialistas, no generalistas",
+      "Periodoncia e implantes es todo lo que hacemos."
+    ],
+    [
+      "Sin sorpresas",
+      "Te explicamos cada paso antes de empezar."
+    ],
+    [
+      "Instalaciones cómodas",
+      "Un espacio pensado para que estés tranquilo."
+    ]
+  ],
+  "close_line": "Lunes a viernes de 9 a. m. a 5 p. m., sábados hasta las 12 m.",
+  "design": {
+    "hero": "statement",
+    "palette": "white-navy-tab",
+    "type": "schibsted",
+    "buttons": "solid",
+    "nav": "nav nav--centre",
+    "mark": "wordmark",
+    "services": "cards",
+    "rhythm": "surface-pairs"
+  },
+  "reviews_list": []
+}

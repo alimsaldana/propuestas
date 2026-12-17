@@ -1,0 +1,91 @@
+{
+  "name": "Consultorio Dental Designer Perú",
+  "short": "Designer Perú",
+  "tagline": "Consultorio dental",
+  "districts": "San Miguel",
+  "rating": "5.0",
+  "reviews": 33,
+  "phone": "51949280588",
+  "address": "Jr. Alfonso Ugarte 444, San Miguel",
+  "h1": "Tu dentista de confianza en San Miguel.",
+  "lead": "Endodoncia y odontología general con la Dra. Gabriela, en Jr. Alfonso Ugarte 444.",
+  "alt": "Sala de espera del Consultorio Dental Designer Perú",
+  "photos": [
+    "img/designer-1.jpg"
+  ],
+  "hours_rows": [
+    [
+      "Lunes a viernes",
+      "9 a. m. a 8 p. m."
+    ],
+    [
+      "Sábado",
+      "9 a. m. a 1 p. m."
+    ],
+    [
+      "Domingo",
+      "Cerrado"
+    ]
+  ],
+  "services_detail": [
+    [
+      "Endodoncia",
+      "Tratamiento de conductos sin dolor."
+    ],
+    [
+      "Odontología general",
+      "Diagnóstico y tratamiento para toda la familia."
+    ],
+    [
+      "Curaciones",
+      "Resinas del color de tu diente."
+    ],
+    [
+      "Limpieza dental",
+      "Prevención cada seis meses."
+    ],
+    [
+      "Especialistas",
+      "Un equipo que trabaja junto a la doctora."
+    ],
+    [
+      "Evaluación completa",
+      "Cada paso explicado antes de empezar."
+    ]
+  ],
+  "services_line": "Odontología general con especialistas.",
+  "why": [
+    [
+      "Paciencia",
+      "Te explicamos cada detalle del procedimiento."
+    ],
+    [
+      "Seguimiento",
+      "Controlamos tus resultados después del tratamiento."
+    ],
+    [
+      "Ambiente tranquilo",
+      "Un consultorio limpio y acogedor."
+    ]
+  ],
+  "close_line": "Lunes a viernes de 9 a. m. a 8 p. m., sábados hasta la 1 p. m.",
+  "doctor": {
+    "name": "Dra. Gabriela",
+    "short": "la Dra. Gabriela",
+    "role": "Endodoncia y odontología general en San Miguel",
+    "label": "Su doctora",
+    "text": "Atiende en Jr. Alfonso Ugarte 444 junto a un equipo de especialistas.",
+    "photo": false
+  },
+  "design": {
+    "hero": "duo",
+    "palette": "swap-pastels",
+    "type": "gabarito",
+    "buttons": "block",
+    "nav": "nav nav--split",
+    "mark": "dots",
+    "services": "rows",
+    "rhythm": "space"
+  },
+  "reviews_list": []
+}
